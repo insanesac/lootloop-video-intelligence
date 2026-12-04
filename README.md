@@ -4,6 +4,12 @@ A standalone portfolio edition of selected LootLoop ideas: local media analysis,
 
 This example uses transparent CPU motion analysis and a controlled moving-subject fixture, not a trained detector or semantic AI model. The complete commercial product, model stack, creator data, analytics and deployment configuration remain private.
 
+## Inspect the result
+
+[Original synthetic landscape video](examples/source.mp4) · [Portrait output](examples/vertical.mp4) · [Measured run manifest](examples/report.json)
+
+The included sample render is a two-second, 360×640 H.264 clip. It passed a full FFmpeg decode and format check. This verifies delivery integrity, not semantic highlight accuracy.
+
 ## Run
 
 Requires Python 3.10+, NumPy, FFmpeg and ffprobe (FFmpeg with libx264 on PATH).
